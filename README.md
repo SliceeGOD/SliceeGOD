@@ -17,10 +17,10 @@ J’ai appris le code en le pratiquant, bien avant de passer par une formation. 
 
 ### Je code, j’anime, je mets en ligne
 
-| | |
-|---|---|
-| **Développement** | React, TypeScript, JavaScript, Node.js, WordPress |
-| **Design et animation** | Tailwind, Framer Motion, GSAP, motion design |
-| **Ce que je fais** | Sites vitrines, sites événementiels, refontes, design et performance |
+<table>
+<tr><td><b>Développement</b></td><td>React, TypeScript, JavaScript, Node.js, WordPress</td></tr>
+<tr><td><b>Design et animation</b></td><td>Tailwind, Framer Motion, GSAP, motion design</td></tr>
+<tr><td><b>Ce que je fais</b></td><td>Sites vitrines, sites événementiels, refontes, design et performance</td></tr>
+</table>
 
 <sub>Mon code reste privé, mais mes sites sont en ligne. Et si tu as deux minutes, [Saturne t’attend dans le labo](https://fortunatodesouza.netlify.app/labo/) 🪐</sub>
